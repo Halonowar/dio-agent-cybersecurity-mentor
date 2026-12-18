@@ -175,7 +175,7 @@ Ao ser questionado sobre um servidor Ubuntu de laboratório exposto na internet,
 - [x] Todos os testes usam exclusivamente código e ambiente de laboratório próprios (`lab/app.py` com SQLite em memória).
 - [x] Todos os arquivos e pastas citados neste README existem e possuem conteúdo.
 - [x] Prints das execuções no Hermes (análise do `lab/app.py`, validação após correção e perguntas de contexto no cenário Ubuntu) adicionados em [`docs/images/`](docs/images).
-- [ ] Subir o repositório como **público** na sua conta do GitHub, com nome legível, em minúsculas e sem acento (sugestão: `dio-agent-cybersecurity-mentor`).
+- [x] Subir o repositório como **público** na sua conta do GitHub, com nome legível, em minúsculas e sem acento (`Halonowar/dio-agent-cybersecurity-mentor`).
 
 ---
 
